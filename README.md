@@ -87,3 +87,7 @@ to its `game\sqpack` folder.
   menus and similar popups cover the inventory, but an ordinary game window dragged over the inventory
   will still show highlights through it.
 - "Junk" is a best guess from game data. Use the right-click overrides for anything it gets wrong.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
