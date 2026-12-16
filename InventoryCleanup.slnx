@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="InventoryCleanup/InventoryCleanup.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="InventoryCleanup.Tests/InventoryCleanup.Tests.csproj" />
+</Solution>

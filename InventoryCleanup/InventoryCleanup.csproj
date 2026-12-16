@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Author>Viktor F. Krown</Author>
+    <Name>Inventory Cleanup</Name>
+    <Punchline>Makes items you can get rid of sparkle in your inventory.</Punchline>
+    <Description>Scans bags 1-4 and highlights items you can clean up, each category in its own color:
+junk that's only good for selling, old seasonal event items, outdated food and potions, gear already in your
+glamour dresser or armoire, and unlock items you can use or sell. Effects (pulse, glitter, glint, pulse once
+or a plain border) and colors are adjustable per category. It never moves, sells or discards anything itself.</Description>
+    <Tags>inventory;cleanup;glamour;highlight</Tags>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+</Project>
